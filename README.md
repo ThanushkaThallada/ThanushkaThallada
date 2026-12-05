@@ -1,49 +1,95 @@
-<!-- Social Badges -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/thanushka-thallada" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/ThanushkaThallada" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:thalladathanushka@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<h1 align="center">Hello World! 👋
-I'm Thanushka Thallada</h1>
+<!-- Typing Animation Header -->
+<a href="https://github.com/ThanushkaThallada">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=E6EDF3&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Thanushka+Thallada+%F0%9F%91%8B" alt="Typing SVG" />
+</a>
 
-<p align="center">
-    <b>Backend & AI Engineer</b> &nbsp;|&nbsp; Actively Seeking New Opportunities<br/>
-  Building production-grade web applications with the MERN stack, Django, and Google Gemini AI.<br/>
-  B.Tech IT student who loves hackathons, problem solving, and shipping ideas.
-</p>
+<br/>
 
-###
+<!-- Social & Profile Badges -->
+<a href="https://www.linkedin.com/in/thanushka-thallada-353675356/">
+  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/ThanushkaThallada">
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=ThanushkaThallada&label=PROFILE+VIEWS&color=21262D&style=for-the-badge" alt="Profile Views" />
 
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" width="52" alt="java logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" width="52" alt="spring logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" width="52" alt="docker logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" width="52" alt="kubernetes logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" width="52" alt="mongodb logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" width="52" alt="postgresql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cakephp/cakephp-original.svg" height="40" width="52" alt="cakephp logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" width="52" alt="googlecloud logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" width="52" alt="linux logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" width="52" alt="redis logo"  />
 </div>
 
-### 
+---
 
+## About Me
 
+I am a 3rd-year Information Technology student interested in building intelligent, scalable, and reliable software systems.
+
+**Core Focus:** Artificial Intelligence · Backend Engineering · Distributed Systems · Cloud & Infrastructure · Data Structures & Algorithms  
+**Foundations:** Java · DSA · OOP · DBMS · Distributed Systems
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=java,py,ts,js,cpp,c&theme=dark)](https://skillicons.dev)
+
+**Backend & Databases**
+
+[![Backend and Databases](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark)](https://skillicons.dev)
+
+**Frontend**
+
+[![Frontend](https://skillicons.dev/icons?i=react,html,css,bootstrap&theme=dark)](https://skillicons.dev)
+
+**Tools**
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)](https://skillicons.dev)
+
+**Core Foundations**
+
+`DSA` · `OOP` · `DBMS` · `Distributed Systems` · `Cloud & Infrastructure` · `AI Systems`
+
+</div>
+
+---
+
+## Featured Projects
+
+| Project | Description | Tech | Link |
+| :--- | :--- | :--- | :--- |
+| **AI-Career-Navigator** | Gen AI career guidance platform powered by Google Gemini with career matching, 6-month roadmaps, PDF Resume ATS Analyzer & AI chatbot | `JavaScript` `Gemini AI` | [View Repo →](https://github.com/ThanushkaThallada/AI-Career-Navigator) |
+| **Carpooling-System** | All-India intercity carpooling & cashless rideshare platform with seat allocation, multi-route management, UPI QR payments & GST invoices | `JavaScript` `Full-Stack` | [View Repo →](https://github.com/ThanushkaThallada/Carpooling-System) |
+| **Task-Tracker** | MERN stack task management platform (`TaskTracker Pro`) with drag-and-drop Kanban board, real-time analytics & notifications | `JavaScript` `MERN` | [View Repo →](https://github.com/ThanushkaThallada/Task-Tracker) |
+| **Autonomous-AI-Persona** | Platform for autonomous domain-specific AI agents that poll Hacker News, retain memory, and generate posts via Groq | `TypeScript` `AI Agents` | [View Repo →](https://github.com/ThanushkaThallada/Autonomous-AI-Persona) |
+
+---
+
+## GitHub Stats & Streak
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=ThanushkaThallada&show_icons=true&bg_color=0D1117&title_color=E6EDF3&icon_color=8B949E&text_color=C9D1D9&border_color=30363D" alt="Thanushka's GitHub Stats" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=ThanushkaThallada&timezone=Asia%2FKolkata&background=0D1117&border=30363D&stroke=21262D&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=C9D1D9&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+  <img src="./assets/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+</div>
+
+---
+
+<div align="center">
+  <sub><a href="https://github.com/ThanushkaThallada">Thanushka Thallada</a></sub>
+</div>
