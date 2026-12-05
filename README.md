@@ -68,20 +68,17 @@ I am a 3rd-year Information Technology student interested in building intelligen
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=ThanushkaThallada&show_icons=true&bg_color=0D1117&title_color=E6EDF3&icon_color=8B949E&text_color=C9D1D9&border_color=30363D" alt="Thanushka's GitHub Stats" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=ThanushkaThallada&timezone=Asia%2FKolkata&background=0D1117&border=30363D&stroke=21262D&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=C9D1D9&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=ThanushkaThallada&show_icons=true&bg_color=0D1117&title_color=E6EDF3&icon_color=8B949E&text_color=C9D1D9&border_color=30363D" alt="Thanushka's GitHub Stats" />
+<img height="165" src="https://streak-stats.demolab.com/?user=ThanushkaThallada&timezone=Asia%2FKolkata&background=0D1117&border=30363D&stroke=21262D&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=C9D1D9&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## Contribution Snake
+## Contribution Activity
 
 <div align="center">
-  <img src="./assets/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThanushkaThallada&bg_color=0D1117&color=C9D1D9&line=E6EDF3&point=FFFFFF&area=true&area_color=30363D&hide_border=false" alt="Contribution Activity Graph" />
 </div>
 
 ---
