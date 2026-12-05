@@ -78,7 +78,7 @@ I am a 3rd-year Information Technology student interested in building intelligen
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThanushkaThallada&bg_color=0D1117&color=C9D1D9&line=E6EDF3&point=FFFFFF&area=true&area_color=30363D&hide_border=false" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ThanushkaThallada&bg_color=0D1117&color=C9D1D9&line=E6EDF3&point=FFFFFF&area=true&area_color=30363D&hide_border=false" alt="Contribution Activity Graph" />
 </div>
 
 ---
