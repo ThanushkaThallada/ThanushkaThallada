@@ -49,10 +49,6 @@ I am a 3rd-year Information Technology student interested in building intelligen
 
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)](https://skillicons.dev)
 
-**Core Foundations**
-
-`DSA` · `OOP` · `DBMS` · `Distributed Systems` · `Cloud & Infrastructure` · `AI Systems`
-
 </div>
 
 ---
